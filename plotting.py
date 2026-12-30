@@ -138,20 +138,20 @@ def plot_approximation_errors(name, pKa_list, c_min=1e-6, c_max=1.0, num=25,
     errors = approximation_errors(pKa_list, conc)
 
     labels = {
-        "sqrt": "近似 1：[H⁺] = √(Ka₁C)（初始 pH）",
+        "sqrt": "近似 1：[H+] = √(Ka1*C)（初始 pH）",
         "quadratic": "近似 2：解二次方程式，只計第一級（初始 pH）",
-        "amphiprotic": "近似 3：(pKa₁ + pKa₂)/2（第一當量點）",
+        "amphiprotic": "近似 3：(pKa1 + pKa2)/2（第一當量點）",
     }
 
     fig, ax = plt.subplots(figsize=(8, 5))
-    ax.axhspan(-tol, tol, color="tab:green", alpha=0.15, label=f"誤差 ≤ {tol} pH")
+    ax.axhspan(-tol, tol, color="tab:green", alpha=0.15, label=f"誤差 <= {tol} pH")
     for key, err in errors.items():
         ax.plot(conc, err, marker="o", markersize=3, linewidth=1.8, label=labels[key])
 
     ax.axhline(0, color="black", linewidth=0.8)
     ax.set_xscale("log")
     ax.set_xlabel("酸的濃度 (M)")
-    ax.set_ylabel("pH 誤差（近似 − 精確）")
+    ax.set_ylabel("pH 誤差（近似 - 精確）")
     ax.set_title(f"{name}：近似法的誤差")
     ax.legend(fontsize=8, loc="best")
     ax.grid(alpha=0.3, which="both")
