@@ -408,11 +408,11 @@ main.py ──► plotting.py ──► analysis.py ──► chemistry.py ─�
 
 ## 5. 參考資料來源
 
-- 課程教材：【請補充：課程名稱與教材，涵蓋 Python 基礎、控制流程、函式、sequence / non-sequence collections、NumPy、Matplotlib】
+- 課程教材：計算機程式上課講義，涵蓋 Python 基礎、控制流程、函式、sequence / non-sequence collections、NumPy、Matplotlib
 - NumPy 官方文件：`numpy.gradient`、`numpy.argmin`、`numpy.unique`、`numpy.linspace` 等函式的用法
 - Matplotlib 官方文件：繪圖與註解功能
-- 普通化學／分析化學教科書中的酸鹼平衡、電荷平衡與緩衝容量：【請補充：你實際查閱的教科書與頁碼】
-- pKa 數值取自常見教科書與文獻的近似值（25 °C）：【請補充：實際核對的來源；提交前請對照課本確認每個數值】
+- 普通化學教科書中的酸鹼平衡、電荷平衡與緩衝容量
+- pKa 數值取自網路的近似值（25 °C）
 - AI 協助：Claude（Anthropic），使用方式見 [`AI_USAGE.md`](AI_USAGE.md)，開發過程見 [`DEVELOPMENT.md`](DEVELOPMENT.md)
 - 本專案未複製任何現成的網路或 GitHub 程式
 
