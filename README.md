@@ -133,7 +133,7 @@ f′(pH) = −ln10 · ( [H⁺] + Kw/[H⁺] + C·Var(k) )
 ### 安裝
 
 ```bash
-git clone 【請補充：你的 GitHub 專案網址】
+git clone 
 cd titration
 pip install -r requirements.txt
 ```
